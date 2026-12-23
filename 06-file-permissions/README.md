@@ -15,7 +15,7 @@ To check file permissions, use:
 ```bash
 ls -l filename
 ```
-Output example:
+Output example:are
 ```bash
 -rwxr--r-- 1 user group 1234 Mar 28 10:00 myfile.sh
 ```
